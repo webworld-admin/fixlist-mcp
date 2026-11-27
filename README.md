@@ -1,6 +1,7 @@
 # FixList MCP server
 
 [![mcptry](https://mcptry.com/badge/com.usefixlist/fixlist)](https://mcptry.com/servers/com.usefixlist/fixlist)
+[![FixList MCP connector](https://glama.ai/mcp/connectors/com.usefixlist/fixlist/badges/score.svg)](https://glama.ai/mcp/connectors/com.usefixlist/fixlist)
 
 The remote MCP server for [FixList](https://usefixlist.com), the website accessibility checker. It lets Claude Code, Cursor and other MCP clients read your FixList reports: accessibility (WCAG 2.1 and 2.2 AA), SEO, security, speed and broken links, with an action plan and AI-ready fix briefs.
 
